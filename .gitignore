@@ -1,0 +1,13 @@
+# IntelliJ / DataGrip
+.idea/
+*.iml
+
+# SQL Server files
+*.mdf
+*.ldf
+*.bak
+*.log
+
+# System
+.DS_Store
+Thumbs.db
